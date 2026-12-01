@@ -203,8 +203,8 @@
             "id": 224747813,
             "language": "JavaScript",
             "license": "0BSD",
-            "last_commit": "2026-11-29T11:43:20Z",
-            "open_issues": 12,
+            "last_commit": "2026-11-30T15:42:14Z",
+            "open_issues": 14,
             "owner": "arlac77",
             "repo": "svelte-websocket-store",
             "stars": 292,
@@ -809,7 +809,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:18:20.162Z",
+    "last_updated": "2026-12-01T07:52:34.368Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Svelte stores",
